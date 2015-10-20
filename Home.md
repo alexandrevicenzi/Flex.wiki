@@ -39,7 +39,7 @@ FAVICON = SITEURL + '/images/favicon.ico'
 ROBOTS = 'index, follow'
 
 COPYRIGHT_YEAR = 2015
-CC_LICENSE = { 'name': 'Creative Commons Attribution-ShareAlike', 'version':'4.0', 'slug': 'by-sa') }
+CC_LICENSE = { 'name': 'Creative Commons Attribution-ShareAlike', 'version':'4.0', 'slug': 'by-sa' }
 
 MAIN_MENU = True
 
