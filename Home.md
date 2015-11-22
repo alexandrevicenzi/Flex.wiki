@@ -23,6 +23,8 @@ See what you can customize.
 | GOOGLE_ANALYTICS | Activate Google Analytics. |
 | GOOGLE_TAG_MANAGER | Activate Google Tag Manager. |
 | STATUSCAKE | Show StatusCake Uptime badge on footer. |
+| PIWIK_ID | ID for the monitored website. You can find the ID in the Piwik admin interface > Settings > Websites. |
+| PIWIK_URL | URL to your Piwik server - without ‘http://‘ at the beginning. |
 
 ### Example
 
