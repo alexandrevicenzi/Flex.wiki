@@ -18,6 +18,7 @@ See what you can customize.
 | SOCIAL | A list of tuples (name, URL) to appear in the "social" section. |
 | MAIN_MENU | Show main menu. |
 | ROBOTS | Robots meta tag value. |
+| CUSTOM_CSS | Path to a CSS file. |
 | ADD_THIS_ID | AddThis public id. |
 | DISQUS_SITENAME | Disqus website's shortname to activate Disqus. |
 | GOOGLE_ANALYTICS | Activate Google Analytics. |
@@ -42,6 +43,11 @@ ROBOTS = 'index, follow'
 
 COPYRIGHT_YEAR = 2015
 CC_LICENSE = { 'name': 'Creative Commons Attribution-ShareAlike', 'version':'4.0', 'slug': 'by-sa' }
+
+EXTRA_PATH_METADATA = {
+    'extra/custom.css': {'path': 'static/custom.css'},
+}
+CUSTOM_CSS = 'static/custom.css'
 
 MAIN_MENU = True
 
