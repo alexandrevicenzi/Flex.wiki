@@ -1,6 +1,6 @@
 ## See who is using Flex
 
-This is a way how things looks like in many settings.
+This is a way to see how things looks like in many settings.
 
 *You can add your site here if you want.*
 
