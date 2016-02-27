@@ -1,5 +1,3 @@
-## Custom settings
-
 See what you can customize.
 
 > Maybe some Pelican settings not work properly.
