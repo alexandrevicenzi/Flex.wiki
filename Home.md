@@ -54,5 +54,5 @@ If setting `SUMMARY_MAX_LENGTH` is set, the default article summary is shown.
 
 ## Code Highlight
 
-If you want to replace Pygments theme (default is GitHub) take a look at [Pygments Docs](http://pygments.org/) and replace `pygments.min.css`.
+The default color is `github`, but you can pickup any other. See more [here](https://github.com/alexandrevicenzi/Flex/wiki/Code-Highlight).
 
