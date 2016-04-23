@@ -8,7 +8,7 @@ See what you can customize.
 | SITESUBTITLE | Short description to show below subtitle. |
 | SITELOGO | Profile picture to show above author name (absolute url). |
 | SITEDESCRIPTION | Site description to use in meta tags. |
-| BROWSER_COLOR | Browser color configuration, based on [google developers reference.](https://developers.google.com/web/fundamentals/design-and-ui/browser-customization/theme-color) |
+| BROWSER_COLOR | Browser color configuration, based on [google developers reference](https://developers.google.com/web/fundamentals/design-and-ui/browser-customization/theme-color). |
 | OG_LOCALE | language_TERRITORY for Open Graph. Default is `en_US`. |
 | COPYRIGHT_YEAR | Copyright year to display on footer. |
 | CC_LICENSE | Creative Commons License to show on footer. |
@@ -20,6 +20,7 @@ See what you can customize.
 | CUSTOM_CSS | Path to a CSS file. |
 | USE_LESS | Use LESS files instead of CSS (avoid on production, it's for testing purpose) |
 | FAVICON | Path to favicon.ico |
+| PYGMENT_STYLE | Code Highlight style. [More info](https://github.com/alexandrevicenzi/Flex/wiki/Code-Highlight). |
 | ADD_THIS_ID | AddThis public id. |
 | DISQUS_SITENAME | Disqus website's shortname to activate Disqus. |
 | GOOGLE_ANALYTICS | Activate Google Analytics. |
@@ -28,4 +29,3 @@ See what you can customize.
 | STATUSCAKE | Show StatusCake Uptime badge on footer. |
 | PIWIK_ID | ID for the monitored website. You can find the ID in the Piwik admin interface > Settings > Websites. |
 | PIWIK_URL | URL to your Piwik server - without ‘http://‘ at the beginning. |
-
