@@ -8,6 +8,7 @@ SITETITLE = 'Foo Bar'
 SITESUBTITLE = 'Web Developer'
 SITEDESCRIPTION = 'Foo Bar\'s Thoughts and Writings'
 SITELOGO = 'http://yoursite.com/img/profile.png'
+BROWSER_COLOR = '#333'
 
 FAVICON = SITEURL + '/images/favicon.ico'
 ROBOTS = 'index, follow'
