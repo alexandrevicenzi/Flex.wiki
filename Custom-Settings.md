@@ -20,7 +20,7 @@ See what you can customize.
 | CUSTOM_CSS | Path to a CSS file. |
 | USE_LESS | Use LESS files instead of CSS (avoid on production, it's for testing purpose) |
 | FAVICON | Path to favicon.ico |
-| PYGMENT_STYLE | Code Highlight style. [More info](https://github.com/alexandrevicenzi/Flex/wiki/Code-Highlight). |
+| PYGMENTS_STYLE | Code Highlight style. [More info](https://github.com/alexandrevicenzi/Flex/wiki/Code-Highlight). |
 | ADD_THIS_ID | AddThis public id. |
 | DISQUS_SITENAME | Disqus website's shortname to activate Disqus. |
 | GOOGLE_ANALYTICS | Activate Google Analytics. |
