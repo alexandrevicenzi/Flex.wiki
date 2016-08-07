@@ -11,7 +11,7 @@ See what you can customize.
 | BROWSER_COLOR | Browser color configuration, based on [google developers reference](https://developers.google.com/web/fundamentals/design-and-ui/browser-customization/theme-color). |
 | OG_LOCALE | language_TERRITORY for Open Graph. Default is `en_US`. |
 | COPYRIGHT_YEAR | Copyright year to display on footer. |
-| CC_LICENSE | Creative Commons License to show on footer. |
+| CC_LICENSE | Creative Commons License to show on footer. Has to be a `dict` with the fields `name` (e.g. `CC-BY-SA`), `slug` (e.g. `by-sa`), and `version` (e.g. `4.0`). |
 | MENUITEMS | A list of tuples (Title, URL) for additional menu items to appear on main menu. |
 | LINKS | A list of tuples (Title, URL) for links to appear on the sidebar menu. |
 | SOCIAL | A list of tuples (name, URL) to appear in the "social" section. |
