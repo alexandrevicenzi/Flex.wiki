@@ -1,6 +1,3 @@
-## Foo
-
-
 > **Note:** This is a draft version for translation support in Flex theme (coming with 2.0 release, see pull request [#46](https://github.com/alexandrevicenzi/Flex/pull/46)
 
 Flex theme supports translation of all messages used in the theme to different languages via [i18n_subsites](https://github.com/getpelican/pelican-plugins/tree/master/i18n_subsites) plugin.
