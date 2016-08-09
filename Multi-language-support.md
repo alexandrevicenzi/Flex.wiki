@@ -18,6 +18,7 @@ import sys
  # THEME must be `/some/path/Flex/`
 sys.path.append(THEME)
 
+JINJA_EXTENSIONS = ['ext.i18n_bypass.i18n']
 
 # Other Pelican conf...
 ```
