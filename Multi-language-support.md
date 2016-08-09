@@ -8,7 +8,7 @@ In order to use Flex you need to enable `i18n_subsites` or bypass translations.
 
 Bypass means that anything will be translated. It's like version 1.x, only in English.
 
-In order to bypass you need to change your `pelican.conf`. This can be done in two different ways.
+In order to bypass you need to change your `pelicanconf.py`. This can be done in two different ways.
 
 ### Using built-in Flex bypass
 
