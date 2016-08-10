@@ -76,3 +76,7 @@ JINJA_EXTENSIONS = [ByPassTrans]
 
 # Other Pelican conf goes here...
 ```
+
+## New translation
+
+Want to translate Flex to another language? Great! Go to [[How to translate]] to know more about.
