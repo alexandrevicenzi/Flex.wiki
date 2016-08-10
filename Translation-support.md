@@ -28,11 +28,14 @@ With this done you can use the theme with texts in English language as usual.
 
 The step above only enable i18n, but it won't translate anything from English.
 
- If you want to translate to another language you need to change `DEFAULT_LANG` in your  `pelicanconf.py`. You should change `LOCALE` and `OG_LOCALE` to match your new configuration too.
+ If you want to translate to another language you need to change `DEFAULT_LANG` and `I18N_TEMPLATES_LANG` in your  `pelicanconf.py`. You should change `LOCALE` and `OG_LOCALE` to match your new configuration too.
 
 For example:
 
 ```python
+# Default theme language.
+I18N_TEMPLATES_LANG = 'en'
+# Your language.
 DEFAULT_LANG = 'de'
 OG_LOCALE = 'de_DE'
 LOCALE = 'de_DE'
