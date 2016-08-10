@@ -1,4 +1,6 @@
-## Go to
+## Welcome to Flex wiki
+
+**Go to**
 
 - [[Code highlight support]]
 - [[Configuration example]]
