@@ -1,10 +1,11 @@
-### Custom Settings
+## Go to
 
-See [Custom Settings](https://github.com/alexandrevicenzi/Flex/wiki/Custom-Settings).
-
-### Example
-
-See [Configuration Example](https://github.com/alexandrevicenzi/Flex/wiki/Configuration-Example).
+- [[Code highlight]]
+- [[Configuration example]]
+- [[Flex settings]]
+- [[Flex users]]
+- [[How to translate]]
+- [[Translation support]]
 
 ### How main menu works?
 
