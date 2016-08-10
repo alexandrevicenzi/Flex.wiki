@@ -28,4 +28,59 @@
 | PIWIK_ID | ID for the monitored website. You can find the ID in the Piwik admin interface > Settings > Websites. |
 | PIWIK_URL | URL to your Piwik server - without ‘http://‘ at the beginning. |
 
+## How Home works?
+
+By default, all article content is shown on Home.
+
+If the article has a custom Summary, the custom summary is shown.
+If setting `SUMMARY_MAX_LENGTH` is set, the default article summary is shown.
+
+### How main menu works?
+
+If `MAIN_MENU = True`, the order is: Home, `MENUITEMS`, Atom and RSS if available.
+
+### How sidebar menu works?
+
+The order is Pages and `LINKS`. `LINKS` are shown in a new page.
+
+### How social menu works?
+
+All icons are provided by [Font Awesome](http://fortawesome.github.io/Font-Awesome/).
+
+A set of icons have custom background, for this you must follow the names below:
+
+- envelope-o (for email)
+- facebook
+- github
+- github-alt
+- google
+- linkedin
+- pinterest
+- rss
+- stack-overflow
+- twitter
+- youtube
+
+Example:
+
+```python
+SOCIAL = (('linkedin', 'https://br.linkedin.com/in/alexandrevicenzi/en'),
+          ('github', 'https://github.com/alexandrevicenzi'),)
+```
+
+If you need more icons, you will need to add a custom background to keep all icons similar.
+
+## Custom File Metadata
+
+| Name | What does it do? |
+|:----:|------------------|
+| Cover | Cover image for social sharing (relative url). |
+| og_locale | Open graph locale for article. |
+
+## Code Highlight
+
+The default color is `github`, but you can pickup any other. See more at [[Code highlight support]]
+
+
+
 See Flex [[Configuration example]] and [[Translation support]] for more details.
