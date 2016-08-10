@@ -1,5 +1,3 @@
-See what you can customize.
-
 > Maybe some Pelican settings not work properly.
 
 | Name | What does it do? |
