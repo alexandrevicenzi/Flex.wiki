@@ -28,4 +28,4 @@
 | PIWIK_ID | ID for the monitored website. You can find the ID in the Piwik admin interface > Settings > Websites. |
 | PIWIK_URL | URL to your Piwik server - without ‘http://‘ at the beginning. |
 
-See Flex [[Configuration-Example]] for more details.
+See Flex [[Configuration example]] and [[Translation support]] for more details.
