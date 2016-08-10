@@ -1,6 +1,6 @@
 ## Go to
 
-- [[Code highlight]]
+- [[Code highlight support]]
 - [[Configuration example]]
 - [[Flex settings]]
 - [[Flex users]]
