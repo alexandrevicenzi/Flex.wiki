@@ -15,9 +15,9 @@ See what you can customize.
 | MENUITEMS | A list of tuples (Title, URL) for additional menu items to appear on main menu. |
 | LINKS | A list of tuples (Title, URL) for links to appear on the sidebar menu. |
 | SOCIAL | A list of tuples (name, URL) to appear in the "social" section. |
-| MAIN_MENU | Show main menu. |
+| MAIN_MENU | If `True` show main menu. |
 | ROBOTS | Robots meta tag value. |
-| CUSTOM_CSS | Path to a CSS file. |
+| CUSTOM_CSS | Path to a CSS file. Need to be used with [EXTRA_PATH_METADATA](http://docs.getpelican.com/en/3.6.3/settings.html#path-metadata). |
 | USE_LESS | Use LESS files instead of CSS (avoid on production, it's for testing purpose) |
 | FAVICON | Path to favicon.ico |
 | PYGMENTS_STYLE | Code Highlight style. [More info](https://github.com/alexandrevicenzi/Flex/wiki/Code-Highlight). |
