@@ -7,7 +7,7 @@ Flex theme supports translations (i18n) of all messages used in the theme to dif
 - German (de)
 - Portuguese (pt_BR)
 
-## Hot to enable translations
+## How to enable translations
 
 At first clone the [pelican-plugins](https://github.com/getpelican/pelican-plugins/) repository and enable i18n for your pelican site by adding the following code to your `pelicanconf.py`:
 
