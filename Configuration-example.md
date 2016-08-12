@@ -43,6 +43,9 @@ JINJA_EXTENSIONS = ['jinja2.ext.i18n']
 DEFAULT_LANG = 'de'
 OG_LOCALE = 'de_DE'
 LOCALE = 'de_DE'
+
+# Default theme language.
+I18N_TEMPLATES_LANG = 'en'
 ```
 
 If you want a full working example take a look [here](https://github.com/alexandrevicenzi/blog/blob/master/pelicanconf.py).
