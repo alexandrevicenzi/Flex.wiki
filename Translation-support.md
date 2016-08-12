@@ -1,4 +1,4 @@
-> **Note:** This is a draft version for translation support in Flex theme (coming with 2.0 release, see pull request [#46](https://github.com/alexandrevicenzi/Flex/pull/46)
+> **Note:** This is a draft version for translation support in Flex theme (coming with 2.0 release, see issue [#43](https://github.com/alexandrevicenzi/Flex/issues/43)
 
 Flex theme supports translations (i18n) of all messages used in the theme to different languages.
 
