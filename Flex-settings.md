@@ -58,6 +58,7 @@ A set of icons have custom background, for this you must follow the names below:
 - pinterest
 - rss
 - stack-overflow
+- soundcloud
 - twitter
 - youtube
 
