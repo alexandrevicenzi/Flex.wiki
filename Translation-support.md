@@ -37,7 +37,24 @@ OG_LOCALE = 'de_DE'
 LOCALE = 'de_DE'
 ```
 
-Now your site is translated to your language.
+Now your site is translated into your language.
+
+## Using more than one language (using subsites)
+
+You're able to deliver content in more than just one language. Basically, that means writing articles in more than just one language and add a `Lang:` meta-tag to the article or page. If you don't want to translate everything please see the following settings in the docs of i18n_subsites:
+
+- `I18N_UNTRANSLATED_ARTICLES`
+- `I18N_UNTRANSLATED_PAGES`
+
+In addition, you have to override some settings for each language:
+
+```python
+I18N_SUBSITES = {
+    'de': {
+        'SITENAME': 'Titel der Seite in deutscher Sprache',
+        }
+    }
+```
 
 ## New translation
 
