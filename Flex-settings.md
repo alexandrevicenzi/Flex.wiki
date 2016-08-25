@@ -81,8 +81,8 @@ If you need more icons, you will need to add a custom background to keep all ico
 
 ## Code Highlight
 
-The default color is `github`, but you can pickup any other. See more at [[Code highlight support]]
+The default color is `github`, but you can pickup any other. See more at [[Code highlight support]].
 
-
+## Want more?
 
 See Flex [[Configuration example]] and [[Translation support]] for more details.
