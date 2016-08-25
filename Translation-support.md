@@ -1,11 +1,11 @@
-> **Note:** This is a draft version for translation support in Flex theme (coming with 2.0 release, see issue [#43](https://github.com/alexandrevicenzi/Flex/issues/43)
+Flex theme supports translations (i18n) of all messages used in the theme to different languages since version 2.0.
 
-Flex theme supports translations (i18n) of all messages used in the theme to different languages.
+> If you will use in English only, you can skip this.
 
 ## Available translations
 
 - German (de)
-- Portuguese (pt_BR)
+- Portuguese (Brazil) (pt_BR)
 
 ## How to enable translations
 
