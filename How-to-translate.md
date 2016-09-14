@@ -10,7 +10,7 @@ Why Transifex? Because anyone can help and it's easy to use.
 
 > This is the best way to translate if you know how Jinja2 and i18n works.
 
-Flex has a tool to help you start translating. You can find it as `translation.sh`. It's a shell script that runs on Linux and maybe on OS X.
+Flex has a tool to help you start translating. You can find it as `translate.sh`. It's a shell script that runs on Linux and maybe on OS X.
 
 ### Usage
 
