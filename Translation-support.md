@@ -7,6 +7,7 @@ Flex theme supports translations (i18n) of all messages used in the theme to dif
 | Language | Code |
 |----------|:----:|
 | German | de |
+| French | fr |
 | Portuguese (Brazil) | pt_BR |
 
 ## How to enable translations
