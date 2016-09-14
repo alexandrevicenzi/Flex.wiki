@@ -17,3 +17,4 @@ This is a way to see how things looks like in many settings.
 | [shell-abuse.ninja](http://shell-abuse.ninja) | [Link](https://github.com/elementalvoid/shell-abuse.ninja) |
 | [michaeltoth.me](http://michaeltoth.me/) | [Link](https://github.com/michaeltoth/michaeltoth) |
 | [rohitja.in](http://rohitja.in) | [Link](https://github.com/esawtooth/esawtooth.github.io) |
+| [gustavofurtado.com.br](http://gustavofurtado.com.br/) | [Link](https://github.com/gustavofoa/gustavofurtado.com.br) |
