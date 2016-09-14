@@ -29,7 +29,7 @@ This tool uses [Flask Babel](https://github.com/python-babel/flask-babel), so, y
 
 Let's translate to Spanish for example. You need to run:
 
-`./translation.sh new es` or `./translation.sh new es_MX`
+`./translate.sh new es` or `./translation.sh new es_MX`
 
 This will create the translation file for Spanish in:
 
@@ -39,7 +39,7 @@ After this, you can open this file with any text editor and fill all missing tra
 
 Then you can compile your translation with:
 
-`./translation.sh compile`
+`./translate.sh compile`
 
 This will create the compiled translation file in:
 
