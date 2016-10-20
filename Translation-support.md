@@ -7,6 +7,7 @@ Flex theme supports translations (i18n) of all messages used in the theme to dif
 | German :de: | de |
 | French :fr: | fr |
 | Portuguese (Brazil) ![br](http://i.imgur.com/9olYWol.png) | pt_BR |
+| Russian 🇷🇺 | ru |
 
 English :us: is the default language.
 
