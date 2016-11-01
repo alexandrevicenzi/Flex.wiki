@@ -5,9 +5,10 @@ Flex theme supports translations (i18n) of all messages used in the theme to dif
 | Language | Code |
 |----------|:----:|
 | German :de: | de |
+| Hungarian :hungary: | hu_HU |
 | French :fr: | fr |
-| Portuguese (Brazil) ![br](http://i.imgur.com/9olYWol.png) | pt_BR |
-| Russian 🇷🇺 | ru |
+| Portuguese (Brazil) :brazil: | pt_BR |
+| Russian :ru: | ru |
 
 English :us: is the default language.
 
@@ -24,7 +25,7 @@ PLUGINS = ['i18n_subsites']
 JINJA_EXTENSIONS = ['jinja2.ext.i18n']
 ```
 
-With this done you can use the theme with texts in English language as usual.
+With this done you can use the theme with texts in the English language as usual.
 
 ### Changing to another language
 
