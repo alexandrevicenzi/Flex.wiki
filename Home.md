@@ -1,12 +1,7 @@
 ## Welcome to Flex wiki
 
-**Go to**
-
-- [[Code highlight support]] if you want to customize your code samples.
-- [[Configuration example]] if you want an example of `pelicanconf.py`.
-- [[Flex settings]] to see all custom settings of Flex.
-- [[Flex users]] to see who is using Flex.
-- [[How to translate]] to create a new translation.
-- [[Translation support]] to enable translation in your site.
+Flex - The minimalist [Pelican](http://blog.getpelican.com/) theme.
 
 If you want to get it running ASAP just jump to [[Configuration example]].
+
+If you want to see some examples jump to [[Flex users]].
