@@ -1,6 +1,6 @@
 ## Welcome to Flex wiki
 
-Flex - The minimalist [Pelican](http://blog.getpelican.com/) theme.
+*Flex - The minimalist [Pelican](http://blog.getpelican.com/) theme.*
 
 If you want to get it running ASAP just jump to [[Configuration example]].
 
