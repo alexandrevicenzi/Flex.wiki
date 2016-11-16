@@ -3,7 +3,7 @@
     - [[Google AdSense]]
     - [[Code Highlight]]
     - [[File Metadata]]
-    - [[Main Menu / Social Menu / Sidebar]]
+    - [Home / Main Menu / Social Menu / Sidebar](Flex Menus)
   - [[Translations]]
     - [[Enable custom translation]]
     - [[Translate to your language]]
