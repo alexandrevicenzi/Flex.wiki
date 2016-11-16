@@ -4,6 +4,7 @@
     - [[Code Highlight]]
     - [[File Metadata]]
     - [Home / Main Menu / Social Menu / Sidebar](Flex Menus)
+    - [[Configuration example]]
   - [[Translations]]
     - [[Enable custom translation]]
     - [[Translate to your language]]
