@@ -1,4 +1,4 @@
-- [[Flex Theme]]
+- [Flex Theme](Home)
   - [[Custom Settings]]
     - [[Google AdSense]]
     - [[Code Highlight]]
