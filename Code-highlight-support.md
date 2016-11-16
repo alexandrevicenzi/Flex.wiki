@@ -28,7 +28,11 @@ Flex has a lot of Pygments Styles ready for use. You just need to pickup some of
 - vs
 - xcode
 
-You can see how most of this styles looks like at [Pygments Demo](http://pygments.org/demo/3738752/).
+```python
+PYGMENTS_STYLE = 'monokai'
+```
+
+> You can see how most of this styles looks like at [Pygments Demo](http://pygments.org/demo/3738752/).
 
 ## How to add new Styles?
 
