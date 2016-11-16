@@ -9,4 +9,4 @@
     - [[Enable custom translation]]
     - [[Translate to your language]]
     - [[Wrong translation? Help us out!]]
-    - [[Supporting multiple translations on your site]]
+    - [[Supporting multiple translations (subsites)]]
