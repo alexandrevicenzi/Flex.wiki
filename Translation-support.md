@@ -6,6 +6,7 @@ Flex theme supports translations (i18n) of all messages used in the theme to dif
 |----------|:----:|
 | German :de: | de |
 | Hungarian :hungary: | hu_HU |
+| Italian :it:| it |
 | French :fr: | fr |
 | Portuguese (Brazil) :brazil: | pt_BR |
 | Russian :ru: | ru |
