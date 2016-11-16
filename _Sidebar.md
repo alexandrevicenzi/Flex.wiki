@@ -10,3 +10,4 @@
     - [[Translate to your language]]
     - [[Wrong translation? Help us out!]]
     - [[Supporting multiple translations (subsites)]]
+  - [[Flex users]]
