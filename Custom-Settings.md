@@ -28,3 +28,4 @@
 | PIWIK_SITE_ID | ID for the monitored website. You can find the ID in the Piwik admin interface > Settings > Websites. |
 | PIWIK_URL | URL to your Piwik server - without ‘http://‘ at the beginning. |
 | HOME_HIDE_TAGS | Hide article tags in Home. |
+| PAGES_SORT_ATTRIBUTE | Allows to specify how page links will be sorted. 'title' by default.  |
