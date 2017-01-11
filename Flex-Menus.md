@@ -17,15 +17,17 @@ The order is Pages and `LINKS`. `LINKS` are shown in a new page.
 
 All icons are provided by [Font Awesome](http://fortawesome.github.io/Font-Awesome/).
 
-A set of icons have custom background, for this you must follow the names below:
+A set of icons have a custom background, for this, you must follow the names below:
 
 - envelope-o (for email)
 - facebook
 - github
+- gitlab
 - github-alt
 - google
 - linkedin
 - pinterest
+- reddit
 - rss
 - stack-overflow
 - soundcloud
