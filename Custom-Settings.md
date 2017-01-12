@@ -21,6 +21,7 @@
 | PYGMENTS_STYLE | Code Highlight style. [More info](https://github.com/alexandrevicenzi/Flex/wiki/Code-Highlight). |
 | ADD_THIS_ID | AddThis public id. |
 | DISQUS_SITENAME | Disqus website's shortname to activate Disqus. |
+| DUOSHUO_SITENAME | duoshuo website's shortname to activate [duoshuo](http://duoshuo.com/) comment plugin. |
 | GOOGLE_ANALYTICS | Activate Google Analytics. |
 | GUAGES | Activate Guag.es analytics. |
 | GOOGLE_TAG_MANAGER | Activate Google Tag Manager. |
