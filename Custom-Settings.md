@@ -30,3 +30,4 @@
 | PIWIK_URL | URL to your Piwik server - without ‘http://‘ at the beginning. |
 | HOME_HIDE_TAGS | Hide article tags in Home. |
 | PAGES_SORT_ATTRIBUTE | Allows to specify how page links will be sorted. 'title' by default.  |
+| GITHUB_CORNER_URL | Link to a Github repo to be displayed in the right top corner (see [Github Corners](https://github.com/tholman/github-corners)). |
