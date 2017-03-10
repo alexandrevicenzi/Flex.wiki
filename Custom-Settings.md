@@ -32,3 +32,4 @@
 | PAGES_SORT_ATTRIBUTE | Allows to specify how page links will be sorted. 'title' by default.  |
 | GITHUB_CORNER_URL | Link to a Github repo to be displayed in the right top corner (see [Github Corners](https://github.com/tholman/github-corners)). |
 | DISABLE_URL_HASH | If `True` hide url hash. About this in [issue](https://github.com/alexandrevicenzi/Flex/issues/77). |
+| PLUGINS | enable [representative_image](https://github.com/getpelican/pelican-plugins/tree/master/representative_image) plugin to get a single image per article in the article list |
