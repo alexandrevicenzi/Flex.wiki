@@ -7,7 +7,7 @@ Flex theme supports translations (i18n) of all messages used in the theme to dif
 | German :de:                       | de    | 2.0 |
 | Spanish :es:                      | es    | 2.2 |
 | Spanish :es:                      | es_ES | 2.2 |
-| Estonian :et:                     | et    | 2.2 |
+| Estonian :estonia:                | et    | 2.2 |
 | Persian (Iran) :iran:             | fa_IR | 2.2 |
 | French :fr:                       | fr    | 2.0 |
 | Hungarian :hungary:               | hu_HU | 2.1 |
