@@ -16,3 +16,5 @@ GOOGLE_ADSENSE = {
     }
 }
 ```
+
+> Google AdSense may take a while to display in the first time. Usually 24 hours.
