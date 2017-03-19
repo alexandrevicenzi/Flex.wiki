@@ -33,6 +33,7 @@ A set of icons have a custom background, for this, you must follow the names bel
 - soundcloud
 - twitter
 - youtube
+- xing
 
 ```python
 MAIN_MENU = True
