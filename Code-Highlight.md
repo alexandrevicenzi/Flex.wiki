@@ -1,5 +1,4 @@
 Flex uses [Pygments](http://pygments.org/) for code highlight and has a lot of styles ready for use. You just need to pickup some of:
-
 - algol
 - algol_nu
 - autumn
@@ -22,6 +21,7 @@ Flex uses [Pygments](http://pygments.org/) for code highlight and has a lot of s
 - pastie
 - perldoc
 - rrt
+- solarized-dark
 - tango
 - trac
 - vim
