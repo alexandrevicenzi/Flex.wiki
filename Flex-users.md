@@ -25,5 +25,5 @@ This is a way to see how things looks like in many settings.
 | [dmytrolitvinov.github.io](https://github.com/dmytrolitvinov/dmytrolitvinov.github.io) | [Link](https://github.com/dmytrolitvinov/dmytrolitvinov.github.io)
 | [tadeoos.github.io](https://tadeoos.github.io/) | [Link](https://github.com/tadeoos/tadeoos.github.io)
 | [blog.benj.me](https://blog.benj.me/) | [Link](https://github.com/bnjbvr/blog.benj.me)
-|[peijunz.github.io](http://peijunz.github.io/)| [Link](https://github.com/peijunz/peijunz.github.io/tree/src)
+|[peijunz.github.io](https://peijunz.github.io/)| [Link](https://github.com/peijunz/peijunz.github.io/tree/src)
 
