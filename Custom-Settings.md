@@ -10,6 +10,7 @@
 | SITEDESCRIPTION      | Site description to use in meta tags.                                                                                                                                |
 | BROWSER_COLOR        | Browser color configuration, based on [google developers reference](https://developers.google.com/web/fundamentals/design-and-ui/browser-customization/theme-color). |
 | OG_LOCALE            | language_TERRITORY for Open Graph. Default is `en_US`.                                                                                                               |
+| COPYRIGHT_NAME       | Copyright name to display on the footer.                                                                                                                             |
 | COPYRIGHT_YEAR       | Copyright year to display on the footer.                                                                                                                             |
 | CC_LICENSE           | Creative Commons License to show on the footer. Has to be a `dict` with the fields `name` (e.g. `CC-BY-SA`), `slug` (e.g. `by-sa`), and `version` (e.g. `4.0`).      |
 | ROBOTS               | Robots meta tag value.                                                                                                                                               |
