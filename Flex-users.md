@@ -29,5 +29,6 @@ This is a way to see how things looks like in many settings.
 |[nihamkin.com](http://www.nihamkin.com/)| [Link](https://github.com/alkhimey/nihamkin.com)
 |[darkrodry.github.io](https://darkrodry.github.io/)| [Link](https://github.com/darkrodry/darkrodry.github.io)
 |[micahsmith.com](https://www.micahsmith.com)| [Link](https://github.com/micahjsmith/micahjsmith.github.io)
+|[resist.guide](https://resist.guide| [Link](https://github.com/resist-guide/resist.guide)
 
 
