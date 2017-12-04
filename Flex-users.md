@@ -30,6 +30,6 @@ This is a way to see how things looks like in many settings.
 |[micahsmith.com](https://www.micahsmith.com)| [Link](https://github.com/micahjsmith/micahjsmith.github.io)
 |[resist.guide](https://resist.guide)| [Link](https://github.com/resist-guide/resist.guide)
 |[chaves.uy](https://chaves.uy)| [Link]()
-|[oscaribv.github.io](oscaribv.github.io)|[Link]()
+|[oscaribv.github.io](https://oscaribv.github.io)|[Link]()
 
 
