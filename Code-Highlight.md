@@ -1,6 +1,9 @@
-Flex uses [Pygments](http://pygments.org/) for code highlight and has a lot of styles ready for use. You just need to pickup some of:
+Flex uses [Pygments](http://pygments.org/) for code highlight and has a lot of styles ready for use. You just need to pick up one from below:
+
+- abap
 - algol
 - algol_nu
+- arduino
 - autumn
 - borland
 - bw
@@ -20,13 +23,15 @@ Flex uses [Pygments](http://pygments.org/) for code highlight and has a lot of s
 - paraiso-light
 - pastie
 - perldoc
+- rainbow_dash
 - rrt
-- solarized-dark
 - tango
 - trac
 - vim
 - vs
 - xcode
+
+And set it in your `pelicanconf.py`.
 
 ```python
 PYGMENTS_STYLE = 'monokai'
@@ -38,4 +43,4 @@ PYGMENTS_STYLE = 'monokai'
 
 Except for `github` all other styles are built in from Pygments. If you want to add a new one, you need to find a Python package that is what you want or you can [create your own](http://pygments.org/docs/styles/#creating-own-styles).
 
-After this, you can run the tool inside Flex to generate all Pygments CSSs. After this just run `gulp pygments`.
+After this, you can run the tool inside Flex to generate all Pygments CSS files and run `gulp` to minify.
