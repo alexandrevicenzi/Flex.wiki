@@ -1,18 +1,14 @@
 ## Using Transifex
 
-> This is the best way to translate if you don't know how to start.
-
 Translate this theme to new languages at [Transifex](https://www.transifex.com/alexandrevicenzi/flex-pelican/).
 
 You will need to request a new translation if not available yet. I'll receive an email and create the new translation for you.
 
 Why Transifex? Because anyone can help and it's easy to use.
 
-## Using the translation theme tool
+## Using `translate.sh`
 
-> This is the best way to translate if you know how Jinja2 and i18n works.
-
-Flex has a tool to help you start translating. You can find it as `translate.sh`. It's a shell script that runs on Linux and maybe on OS X.
+Do **NOT** use this tool to add new languages. The main reason is that Transifex does not sync with GitHub.
 
 ### Usage
 
@@ -27,7 +23,7 @@ Command line parameters.
 
 This tool uses [Flask Babel](https://github.com/python-babel/flask-babel), so, you need to have Python 2.7+, Python Pip and gettext installed.
 
-## Translation flow
+### Translation flow
 
 Let's translate to Spanish for example. You need to run:
 
