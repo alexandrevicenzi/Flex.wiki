@@ -31,15 +31,15 @@
 
 | Name | What does it do? |
 |:----:|------------------|
-| ADD_THIS_ID        | AddThis public id.                                              |
-| DISQUS_SITENAME    | Disqus website's shortname to activate Disqus.                  |
-| DUOSHUO_SITENAME   | [duoshuo](http://duoshuo.com/) website's shortname to activate. |
-| GOOGLE_ANALYTICS   | Activate Google Analytics.                                      |
-| GUAGES             | Activate Guag.es analytics.                                     |
-| GOOGLE_TAG_MANAGER | Activate Google Tag Manager.                                    |
-| STATUSCAKE         | Show StatusCake Uptime badge on the footer.                     |
-| PIWIK_SITE_ID      | ID for the monitored website.                                   |
-| PIWIK_URL          | URL to your Piwik server - without ‘http://‘ at the beginning.  |
+| ADD_THIS_ID                      | AddThis public id.                                                     |
+| DISQUS_SITENAME                  | Disqus website's shortname to activate Disqus.                         |
+| DUOSHUO_SITENAME                 | [duoshuo](http://duoshuo.com/) website's shortname to activate.        |
+| GOOGLE_ANALYTICS                 | Activate Google Analytics.                                             |
+| GUAGES                           | Activate Guag.es analytics.                                            |
+| GOOGLE_TAG_MANAGER               | Activate Google Tag Manager.                                           |
+| STATUSCAKE                       | Show StatusCake Uptime badge on the footer.                            |
+| PIWIK_SITE_ID or MATOMO_SITE_ID  | ID for the monitored website.                                          |
+| PIWIK_URL or MATOMO_SITE_ID      | URL to your Piwik/Matomo server - without ‘https://‘ at the beginning.  |
 
 ## Plugins
 
