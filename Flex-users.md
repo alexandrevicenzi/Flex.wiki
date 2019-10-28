@@ -32,4 +32,5 @@ This is a way to see how things looks like in many settings.
 |[alxd.org](https://alxd.org/)| [Link](https://github.com/pawelchojnacki)
 |[ewhisper.cn](http://www.ewhisper.cn/)| [Link](https://github.com/east4ming/my-pelican)
 |[realnitinworks.netlify.com](https://realnitinworks.netlify.com/)| [Link](https://github.com/realnitinworks/my-blog)
+|[blog.fidelramos.net](https://blog.fidelramos.net)| [Link](https://github.com/haplo/blog.fidelramos.net)
 
