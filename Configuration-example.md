@@ -1,4 +1,4 @@
-Above you can see how to configure Flex theme.
+Below you can see how to configure Flex theme.
 
 ```python
 AUTHOR = 'Foo Bar'
@@ -27,6 +27,8 @@ EXTRA_PATH_METADATA = {
 CUSTOM_CSS = 'static/custom.css'
 
 MAIN_MENU = True
+
+LINKS_IN_NEW_TAB = 'external'
 
 ADD_THIS_ID = 'ra-77hh6723hhjd'
 DISQUS_SITENAME = 'yoursite'
