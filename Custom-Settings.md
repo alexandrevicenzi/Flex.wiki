@@ -26,6 +26,7 @@
 | FAVICON              | Path to favicon.ico                                                                 |
 | PYGMENTS_STYLE       | Code Highlight style. [More info][3].                                               |
 | ARTICLE_HIDE_TRANSLATION | Hide translation menu.                                                          |
+| LINKS_IN_NEW_TAB     | Whether to open `LINKS` in a new window or not. If unset, `True`, `None` or `all` then all `LINKS` will open in a new window. If `external` only `LINKS` to external websites will open in a new window, internal links will open in the same window. With any other value (recommended `False`) all links will open in the same window. |
 
 ## Integrations
 
