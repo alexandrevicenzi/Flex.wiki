@@ -41,6 +41,7 @@
 | STATUSCAKE                       | Show StatusCake Uptime badge on the footer.                            |
 | PIWIK_SITE_ID or MATOMO_SITE_ID  | ID for the monitored website.                                          |
 | PIWIK_URL or MATOMO_URL          | URL to your Piwik/Matomo server - without ‘https://‘ at the beginning.  |
+| ISSO_URL                         | URL of your Isso comment server. See [The Isso Docs](https://posativ.org/isso/docs/configuration/client/#data-isso) for details. |
 
 ## Plugins
 
