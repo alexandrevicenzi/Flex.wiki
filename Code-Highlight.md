@@ -14,6 +14,7 @@ Flex uses [Pygments](http://pygments.org/) for code highlight and has a lot of s
 - fruity
 - github
 - igor
+- inkpot
 - lovelace
 - manni
 - monokai
@@ -25,6 +26,12 @@ Flex uses [Pygments](http://pygments.org/) for code highlight and has a lot of s
 - perldoc
 - rainbow_dash
 - rrt
+- sas
+- solarized-dark
+- solarized-light
+- stata-dark
+- stata-light
+- stata
 - tango
 - trac
 - vim
