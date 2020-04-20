@@ -8,10 +8,7 @@ This is a way to see how things looks like in many settings.
 |:----:|:------:|
 | [blog.alexandrevicenzi.com](http://blog.alexandrevicenzi.com/) | [Link](https://github.com/alexandrevicenzi/blog) |
 |[girisagar46.github.io](https://girisagar46.github.io/)|[Link](https://github.com/girisagar46/girisagar46.github.io)|
-|[amitness.com](https://amitness.com/)|[Link](https://github.com/studenton/studenton.github.io)|
-| [blog.maugzoide.com](http://blog.maugzoide.com/) | [Link](https://github.com/mauricioabreu/blog)|
 | [dvatvani.github.io](http://dvatvani.github.io) | [Link](https://github.com/dvatvani/dvatvani.github.io) |
-| [www.j4nu5.com](http://www.j4nu5.com) | [Link](https://github.com/j4nu5/j4nu5.github.io) |
 | [garybake.com](http://garybake.com) | [Link](https://github.com/garybake/blog) |
 | [cassiobotaro.github.io](https://cassiobotaro.github.io/) | [Link](https://github.com/cassiobotaro/cassiobotaro.github.io) |
 | [shell-abuse.ninja](http://shell-abuse.ninja) | [Link](https://github.com/elementalvoid/shell-abuse.ninja) |
@@ -19,8 +16,6 @@ This is a way to see how things looks like in many settings.
 | [rohitja.in](http://rohitja.in) | [Link](https://github.com/esawtooth/esawtooth.github.io) |
 | [gustavofurtado.com.br](http://gustavofurtado.com.br/) | [Link](https://github.com/gustavofoa/gustavofurtado.com.br) |
 | [pwn.nz](https://pwn.nz/) | [Link](https://gitlab.com/Rtzq0/pwn.nz) |
-| [jesusmtnez.gitlab.io](https://jesusmtnez.gitlab.io/) | [Link](https://gitlab.com/JesusMtnez/jesusmtnez.gitlab.io)
-| [tadeoos.github.io](https://tadeoos.github.io/) | [Link](https://github.com/tadeoos/tadeoos.github.io)
 |[nihamkin.com](http://www.nihamkin.com/)| [Link](https://github.com/alkhimey/nihamkin.com)
 |[darkrodry.github.io](https://darkrodry.github.io/)| [Link](https://github.com/darkrodry/darkrodry.github.io)
 |[micahsmith.com](https://www.micahsmith.com)| [Link](https://github.com/micahjsmith/micahjsmith.github.io)
