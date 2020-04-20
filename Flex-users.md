@@ -6,7 +6,7 @@ This is a way to see how things looks like in many settings.
 
 | Site | Source |
 |:----:|:------:|
-| [Flex Demo Blog](https://flex.alxd.me/blog/) | [Link](https://flex.alxd.me/blog/) |
+| [Flex Demo Blog](https://flex.alxd.me/blog/) | [Link](https://github.com/alexandrevicenzi/Flex/tree/master/docs) |
 |[girisagar46.github.io](https://girisagar46.github.io/)|[Link](https://github.com/girisagar46/girisagar46.github.io)|
 | [dvatvani.github.io](http://dvatvani.github.io) | [Link](https://github.com/dvatvani/dvatvani.github.io) |
 | [garybake.com](http://garybake.com) | [Link](https://github.com/garybake/blog) |
