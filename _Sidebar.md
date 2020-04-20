@@ -5,6 +5,7 @@
     - [[File Metadata]]
     - [Home - Main Menu - Social Menu - Sidebar](Flex-Menus)
     - [[Isso Comment Server]]
+    - [[Dark Mode]]
     - [[Configuration example]]
   - [[Translations]]
     - [[Enable custom translation]]
