@@ -2,6 +2,8 @@ Flex theme supports translations (i18n) of all messages used in the theme to dif
 
 ## Available translations
 
+> Messages may not be fully translated, feel free to [contribute](https://github.com/alexandrevicenzi/Flex/wiki/Translate-to-your-language).
+
 | Language | Code | Since |
 |----------|:----:|:-----:|
 | German :de:                       | de    | 2.0 |
