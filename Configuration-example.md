@@ -50,4 +50,4 @@ LOCALE = 'de_DE'
 I18N_TEMPLATES_LANG = 'en'
 ```
 
-If you want a full working example take a look [here](https://github.com/alexandrevicenzi/blog/blob/master/docs/pelicanconf.py).
+If you want a full working example take a look [here](https://github.com/alexandrevicenzi/Flex/blob/master/docs/pelicanconf.py).
