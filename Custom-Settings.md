@@ -12,7 +12,7 @@
 | OG_LOCALE            | language_TERRITORY for Open Graph. Default is `en_US`.                              |
 | COPYRIGHT_NAME       | Copyright name to display on the footer.                                            |
 | COPYRIGHT_YEAR       | Copyright year to display on the footer.                                            |
-| CC_LICENSE           | Creative Commons License to show on the footer. Must be a `dict`.                   |
+| CC_LICENSE           | Creative Commons License to show on the footer. More details in [[CC License]].     |
 | ROBOTS               | Robots meta tag value.                                                              |
 | HOME_HIDE_TAGS       | Hide article tags in Home.                                                          |
 | DISABLE_URL_HASH     | If `True` hide URL hash.                                                            |
