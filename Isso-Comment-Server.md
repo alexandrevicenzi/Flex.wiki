@@ -1,13 +1,13 @@
 Flex has an integration with the [Isso](https://posativ.org/isso/) comment server.
 
-To enable the Isso integration, first follow the [installation instructions on the Isso documentation](https://posativ.org/isso/docs/install/). Then, add the following to your config:
+To enable the Isso integration, first, follow the [installation instructions on the Isso documentation](https://posativ.org/isso/docs/install/). Then, add the following to your config:
 
 ```python
 ISSO_URL = "//comments.example.tld"
 ```
-(replace `comments.example.tld` with wherever your comment server is located).
+> Replace `comments.example.tld` with your comment server domain.
 
-### Optional parameters
+## Optional parameters
 
 There are additional, optional parameters which can be used to configure the integration.
 
