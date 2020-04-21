@@ -1,10 +1,8 @@
-## Using `translate.sh`
-
 Do **NOT** use this tool to add new languages use [Transifex](https://github.com/alexandrevicenzi/Flex/wiki/Translate-to-your-language) instead.
 
 The main reason is that Transifex does not sync with GitHub.
 
-### Usage
+## Usage
 
 Command-line parameters:
 
@@ -13,11 +11,11 @@ Command-line parameters:
     update          update all translations based on POT file.
     extract         extract all messages from templates and create the POT file.
 
-### Requirements
+## Requirements
 
 This tool uses Babel, install with `pip install pybabel`.
 
-### Translation flow
+## Translation flow
 
 Let's translate to Spanish for example. You need to run:
 
