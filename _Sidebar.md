@@ -8,7 +8,7 @@
   - [[Dark Mode]]
   - [[Configuration example]]
 - [[Translations]]
-  - [[Enable custom translation]]
+  - [[Enable translation]]
   - [[Translate to your language]]
   - [[Using translate.sh]]
   - [[Wrong translation? Help us out!]]
