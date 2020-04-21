@@ -10,6 +10,7 @@
 - [[Translations]]
   - [[Enable custom translation]]
   - [[Translate to your language]]
+  - [[Using translate.sh]]
   - [[Wrong translation? Help us out!]]
   - [[Supporting multiple translations (subsites)]]
 - [[Flex users]]
