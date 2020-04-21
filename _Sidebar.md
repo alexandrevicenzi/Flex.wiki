@@ -3,6 +3,7 @@
   - [[Google AdSense]]
   - [[Code Highlight]]
   - [[File Metadata]]
+  - [[CC License]]
   - [Home - Main Menu - Social Menu - Sidebar](Flex-Menus)
   - [[Isso Comment Server]]
   - [[Dark Mode]]
