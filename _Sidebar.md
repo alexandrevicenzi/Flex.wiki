@@ -4,7 +4,7 @@
   - [[Code Highlight]]
   - [[File Metadata]]
   - [[CC License]]
-  - [[Menus]](Flex-Menus)
+  - [Menus](Flex-Menus)
   - [[Isso Comment Server]]
   - [[Dark Mode]]
   - [[Configuration example]]
