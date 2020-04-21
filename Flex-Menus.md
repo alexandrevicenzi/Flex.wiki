@@ -1,54 +1,48 @@
-## How Home works?
+## How the main menu works?
 
-By default, all article content is shown on Home.
+If `MAIN_MENU = True`, the order is:
 
-If the article has a custom Summary, the custom summary is shown.
-If setting `SUMMARY_MAX_LENGTH` is set, the default article summary is shown.
-
-## How main menu works?
-
-If `MAIN_MENU = True`, the order is: Home, `MENUITEMS`, Atom and RSS if available.
+Home, `MENUITEMS`, Atom and RSS if available.
 
 ## How sidebar menu works?
 
-The order is Pages and `LINKS`. `LINKS` are shown in a new page.
+The order is Pages and `LINKS`.
+
+You can control `LINKS` with `LINKS_IN_NEW_TAB`, more details in [Settings](https://github.com/alexandrevicenzi/Flex/wiki/Custom-Settings).
 
 ## How social menu works?
 
 All icons are provided by [Font Awesome](http://fortawesome.github.io/Font-Awesome/).
 
-A set of icons have a custom background, for this, you must follow the names below:
+A set of icons have custom background. If the one you choose does not, include in your custom CSS or send a PR to the project.
 
-- envelope-o (for email)
-- facebook
-- github
-- gitlab
-- github-alt
-- google
-- linkedin
-- pinterest
-- reddit
-- rss
-- stack-overflow
-- soundcloud
-- twitter
-- youtube
-- xing
+You can customize colors with:
+
+```css
+a.sc-<icon> {
+  background-color: #color;
+}
+```
+## Example
 
 ```python
 MAIN_MENU = True
 
-LINKS = (('Portfolio', 'http://alexandrevicenzi.com'),)
+LINKS = (
+    ("Portfolio", "http://alexandrevicenzi.com"),
+)
 
-SOCIAL = (('linkedin', 'https://br.linkedin.com/in/alexandrevicenzi/en'),
-          ('github', 'https://github.com/alexandrevicenzi'),
-          ('google', 'https://google.com/+AlexandreVicenzi'),
-          ('twitter', 'https://twitter.com/alxvicenzi'),
-          ('rss', '//blog.alexandrevicenzi.com/feeds/all.atom.xml'))
+SOCIAL = (
+    ("linkedin", "https://www.linkedin.com/in/alexandrevicenzi/en"),
+    ("github", "https://github.com/alexandrevicenzi"),
+    ("twitter", "https://twitter.com/alxvicenzi"),
+)
 
-MENUITEMS = (('Archives', '/archives.html'),
-             ('Categories', '/categories.html'),
-             ('Tags', '/tags.html'),)
+MENUITEMS = (
+    ("Archives", "/archives.html"),
+    ("Categories", "/categories.html"),
+    ("Tags", "/tags.html"),
+)
 ```
 
-> If you need more icons, you will need to add a custom background to keep all icons similar.
+> Archives, Authors, Categories, and Tags will be properly translated when used in `MENUITEMS`, but not other words.
