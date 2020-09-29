@@ -23,6 +23,8 @@ The step above only enable i18n, but it won't translate anything from English.
 
 If you want to translate to another language you need to change `DEFAULT_LANG` and `I18N_TEMPLATES_LANG` in your  `pelicanconf.py`. You should change `LOCALE` and `OG_LOCALE` to match your new configuration too.
 
+*IMPORTANT: `I18N_TEMPLATES_LANG` must **not** be set to the language in which you want to translate your site, but to the **original** language in which templates are written (in this case, `en`).*
+
 For example:
 
 ```python
