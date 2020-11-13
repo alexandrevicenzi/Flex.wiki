@@ -29,3 +29,4 @@ This is a way to see how things looks like in many settings.
 |[blog.fidelramos.net](https://blog.fidelramos.net)| [Link](https://github.com/haplo/blog.fidelramos.net)
 |[sumnerevans.com](https://sumnerevans.com)| [Link](https://gitlab.com/sumner/sumnerevans.com)
 |[good combination](https://lserra.github.io/)| [Link](https://github.com/lserra/lserra.github.io)
+|[rate1.site](https://rate1.site/)| [Link](https://github.com/rate1)
