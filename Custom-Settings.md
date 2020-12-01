@@ -14,6 +14,7 @@
 | COPYRIGHT_YEAR       | Copyright year to display on the footer.                                            |
 | CC_LICENSE           | Creative Commons License to show on the footer. More details in [[CC License]].     |
 | ROBOTS               | Robots meta tag value.                                                              |
+| REL_CANONICAL        | If `True` emit canonical links, based on [google developers reference][5].          |
 | HOME_HIDE_TAGS       | Hide article tags in Home.                                                          |
 | DISABLE_URL_HASH     | If `True` hide URL hash.                                                            |
 | PAGES_SORT_ATTRIBUTE | Allows specifying how page links will be sorted. 'title' by default.                |
@@ -54,3 +55,4 @@
 [2]: http://docs.getpelican.com/en/stable/settings.html#path-metadata
 [3]: https://github.com/alexandrevicenzi/Flex/wiki/Code-Highlight
 [4]: https://github.com/tholman/github-corners
+[5]: https://developers.google.com/search/docs/advanced/crawling/consolidate-duplicate-urls#specify-a-canonical-page
