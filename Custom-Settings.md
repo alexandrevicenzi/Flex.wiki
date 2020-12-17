@@ -39,6 +39,7 @@
 | GOOGLE_ANALYTICS                 | Activate Google Analytics.                                             |
 | GUAGES                           | Activate Guag.es analytics.                                            |
 | GOOGLE_TAG_MANAGER               | Activate Google Tag Manager.                                           |
+| GOOGLE_GLOBAL_SITE_TAG           | Activate Google Analytics 4.                                           |
 | STATUSCAKE                       | Show StatusCake Uptime badge on the footer.                            |
 | PIWIK_SITE_ID or MATOMO_SITE_ID  | ID for the monitored website.                                          |
 | PIWIK_URL or MATOMO_URL          | URL to your Piwik/Matomo server - without ‘https://‘ at the beginning.  |
