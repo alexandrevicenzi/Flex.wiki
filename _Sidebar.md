@@ -1,5 +1,6 @@
 - [Flex Theme](Home)
 - [[Custom Settings]]
+  - [[Google Analytics]]
   - [[Google AdSense]]
   - [[Code Highlight]]
   - [[File Metadata]]
