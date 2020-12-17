@@ -1,6 +1,6 @@
 Flex allows you to track your website using Google Analytics.
 
-For Google Analytics 4
+For Google Analytics 4:
 ```python
 GOOGLE_GLOBAL_SITE_TAG = 'G-XXXX' # Your Google Analytics 4 Property ID
 ```
