@@ -24,7 +24,7 @@
 | SOCIAL               | A list of tuples (name, URL) to appear in the "social" section.                     |
 | CUSTOM_CSS           | Path to a CSS file. Need to be used with [EXTRA_PATH_METADATA][2].                  |
 | USE_LESS             | Use LESS files instead of CSS (avoid on production, it's for testing purpose)       |
-| USE_GOOGLE_FONTS     | If False, disable google fonts                                                      |
+| USE_GOOGLE_FONTS     | If `False` disable Google fonts                                                     |
 | FAVICON              | Path to favicon.ico                                                                 |
 | PYGMENTS_STYLE       | Code Highlight style. [More info][3].                                               |
 | ARTICLE_HIDE_TRANSLATION | Hide translation menu.                                                          |
