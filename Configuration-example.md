@@ -21,6 +21,8 @@ CC_LICENSE = {
 
 COPYRIGHT_YEAR = 2020
 
+STATIC_PATHS = ["extra/custom.css"]
+
 EXTRA_PATH_METADATA = {
     "extra/custom.css": {"path": "static/custom.css"},
 }
