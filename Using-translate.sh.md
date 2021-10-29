@@ -13,7 +13,7 @@ Command-line parameters:
 
 ## Requirements
 
-This tool uses Babel, install with `pip install pybabel`.
+This tool uses Babel, install with `pip install Babel`.
 
 ## Translation flow
 
