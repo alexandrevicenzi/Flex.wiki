@@ -8,7 +8,7 @@
 | SITESUBTITLE         | Short description to show below subtitle.                                           |
 | SITELOGO             | Profile picture to show above author name (absolute URL).                           |
 | SITEDESCRIPTION      | Site description to use in meta tags.                                               |
-| BROWSER_COLOR        | Browser color configuration, based on [google developers reference][1].             |
+| BROWSER_COLOR        | Browser color configuration, based on [theme-color meta element][1].             |
 | OG_LOCALE            | language_TERRITORY for Open Graph. Default is `en_US`.                              |
 | COPYRIGHT_NAME       | Copyright name to display on the footer.                                            |
 | COPYRIGHT_YEAR       | Copyright year to display on the footer.                                            |
@@ -53,7 +53,7 @@
 | GITHUB_CORNER_URL | Link to a Github repo to be displayed in the right top corner (see [Github Corners][4]). |
 
 
-[1]: https://developers.google.com/web/fundamentals/design-and-ui/browser-customization/theme-color
+[1]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta/name/theme-color
 [2]: http://docs.getpelican.com/en/stable/settings.html#path-metadata
 [3]: https://github.com/alexandrevicenzi/Flex/wiki/Code-Highlight
 [4]: https://github.com/tholman/github-corners
