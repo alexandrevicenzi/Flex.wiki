@@ -14,7 +14,6 @@ This is a way to see how things looks like in many settings.
 | [shell-abuse.ninja](http://shell-abuse.ninja) | [Link](https://github.com/elementalvoid/shell-abuse.ninja) |
 | [michaeltoth.me](http://michaeltoth.me/) | [Link](https://github.com/michaeltoth/michaeltoth) |
 | [gustavofurtado.com.br](http://gustavofurtado.com.br/) | [Link](https://github.com/gustavofoa/gustavofurtado.com.br) |
-| [pwn.nz](https://pwn.nz/) | [Link](https://gitlab.com/Rtzq0/pwn.nz) |
 |[nihamkin.com](http://www.nihamkin.com/)| [Link](https://github.com/alkhimey/nihamkin.com)
 |[darkrodry.github.io](https://darkrodry.github.io/)| [Link](https://github.com/darkrodry/darkrodry.github.io)
 |[micahsmith.com](https://www.micahsmith.com)| [Link](https://github.com/micahjsmith/micahjsmith.github.io)
