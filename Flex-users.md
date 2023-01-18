@@ -13,7 +13,6 @@ This is a way to see how things looks like in many settings.
 | [garybake.com](http://garybake.com) | [Link](https://github.com/garybake/blog) |
 | [shell-abuse.ninja](http://shell-abuse.ninja) | [Link](https://github.com/elementalvoid/shell-abuse.ninja) |
 | [michaeltoth.me](http://michaeltoth.me/) | [Link](https://github.com/michaeltoth/michaeltoth) |
-| [rohitja.in](http://rohitja.in) | [Link](https://github.com/esawtooth/esawtooth.github.io) |
 | [gustavofurtado.com.br](http://gustavofurtado.com.br/) | [Link](https://github.com/gustavofoa/gustavofurtado.com.br) |
 | [pwn.nz](https://pwn.nz/) | [Link](https://gitlab.com/Rtzq0/pwn.nz) |
 |[nihamkin.com](http://www.nihamkin.com/)| [Link](https://github.com/alkhimey/nihamkin.com)
