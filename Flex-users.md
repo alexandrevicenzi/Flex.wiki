@@ -25,7 +25,6 @@ This is a way to see how things looks like in many settings.
 |[ewhisper.cn](http://www.ewhisper.cn/)| [Link](https://github.com/east4ming/my-pelican)
 |[realnitinworks.netlify.com](https://realnitinworks.netlify.com/)| [Link](https://github.com/realnitinworks/my-blog)
 |[blog.fidelramos.net](https://blog.fidelramos.net)| [Link](https://github.com/haplo/blog.fidelramos.net)
-|[sumnerevans.com](https://sumnerevans.com)| [Link](https://gitlab.com/sumner/sumnerevans.com)
 |[good combination](https://lserra.github.io/)| [Link](https://github.com/lserra/lserra.github.io)
 |[rate1.site](https://rate1.site/)| [Link](https://github.com/rate1)
 |[christiancardone.com](https://www.christiancardone.com/)| [Link](https://github.com/Christian-Cardone)
