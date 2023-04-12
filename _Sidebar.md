@@ -8,6 +8,7 @@
   - [Menus](Flex-Menus)
   - [[Isso Comment Server]]
   - [[Dark Mode]]
+  - [[Pelican Search]]
   - [[Configuration example]]
 - [[Translations]]
   - [[Enable translation]]
