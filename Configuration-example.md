@@ -48,6 +48,9 @@ LOCALE = "de_DE"
 
 # Default theme language.
 I18N_TEMPLATES_LANG = "en"
+
+# Pelican-search Configuration
+STORK_INPUT_OPTIONS = {"stemming": "German", "url_prefix": SITEURL}
 ```
 
 If you want a full working example take a look [here](https://github.com/alexandrevicenzi/Flex/blob/master/docs/pelicanconf.py).
