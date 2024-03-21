@@ -20,7 +20,7 @@ PYGMENTS_STYLE = 'emacs'
 PYGMENTS_STYLE_DARK = 'monokai'
 ```
 
-Example of site that is using this configuration: [sumnerevans.com](https://sumnerevans.com).
+~~Example of site that is using this configuration: [sumnerevans.com](https://sumnerevans.com).~~ (I'm using a different theme now)
 
 ### Browser Support
 
