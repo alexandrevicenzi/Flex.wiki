@@ -20,8 +20,6 @@ PYGMENTS_STYLE = 'emacs'
 PYGMENTS_STYLE_DARK = 'monokai'
 ```
 
-Example of site that is using this configuration: [epoc.fr](https://epoc.fr).
-
 ### Browser Support
 
 * The `THEME_COLOR_AUTO_DETECT_BROWSER_PREFERENCE` setting relies on the `prefers-color-scheme` media query. The latest releases of all major browsers except for Internet Explorer this ([Can I use](https://caniuse.com/#feat=mdn-css_at-rules_media_prefers-color-scheme)).
