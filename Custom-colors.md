@@ -32,14 +32,14 @@ Add the following CSS to your custom CSS file (if it's not already set up, see a
         --text: var(--dark-text);
     }
 
-    // Set body variables to the "light" ones if user explicitly sets mode to light
+    // Set global variables to the "light" ones if user explicitly sets mode to light
     body.light-theme {
         --accent-color: var(--accent-color-light);
         --accent-color-secondary: var(--accent-color-secondary-light);
         --text: var(--light-text);
     }
 
-    // Set body variables to the "dark" ones if user explicitly sets mode to dark
+    // Set global variables to the "dark" ones if user explicitly sets mode to dark
     body.dark-theme {
         --accent-color: var(--accent-color-dark);
         --accent-color-secondary: var(--accent-color-secondary-dark);
