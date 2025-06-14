@@ -1,4 +1,4 @@
-Using custom CSS, it is very easy to change the default theme's colors.
+Using custom CSS, it is very easy to change the theme's default colors.
 
 Add the following CSS to your custom CSS file (if it's not already set up, see an example configuration [here](Configuration-example)) and change colors to yours:
 
