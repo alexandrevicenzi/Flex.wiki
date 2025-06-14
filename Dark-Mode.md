@@ -27,3 +27,7 @@ Example of site that is using this configuration: [epoc.fr](https://epoc.fr).
 * The `THEME_COLOR_AUTO_DETECT_BROWSER_PREFERENCE` setting relies on the `prefers-color-scheme` media query. The latest releases of all major browsers except for Internet Explorer this ([Can I use](https://caniuse.com/#feat=mdn-css_at-rules_media_prefers-color-scheme)).
 * JavaScript is *not* required for the `THEME_COLOR`, `THEME_COLOR_AUTO_DETECT_BROWSER_PREFERENCE`, and `PYGMENTS_STYLE` settings to work. (Only the media query is used.)
 * JavaScript *is* required for the `THEME_COLOR_ENABLE_USER_OVERRIDE` to work.
+
+## See also
+
+[How to change default theme's colors](Custom-colors)
