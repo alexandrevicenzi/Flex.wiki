@@ -30,4 +30,4 @@ Example of site that is using this configuration: [epoc.fr](https://epoc.fr).
 
 ## See also
 
-[How to change the default theme's colors](Custom colors)
+[How to change the default theme's colors](Custom-colors)
