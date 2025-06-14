@@ -18,6 +18,9 @@ Add the following CSS to your custom CSS file (if it's not already set up, see a
     --accent-color-secondary-dark: #80c23e;
     --dark-text: #111111;
 
+    // Do not modify anything after this line
+    // --------------------------------------------
+
     // Set global variables to the "light" ones if user prefers light mode (or have no prefs)
     @media (prefers-color-scheme: light), (prefers-color-scheme: no-preference) {
         --accent-color: var(--accent-color-light);
