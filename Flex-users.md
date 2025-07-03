@@ -7,7 +7,6 @@ This is a way to see how things looks like in many settings.
 | Site | Source |
 |:----:|:------:|
 | [Flex Demo Blog](https://flex.alxd.me/) | [Link](https://github.com/alexandrevicenzi/Flex/tree/master/docs) |
-| [epoc.fr](https://epoc.fr/) | (not yet available) |
 | [street.yoga](https://www.street.yoga/) | [Link](https://github.com/miron/pelican)
 |[girisagar46.github.io](https://girisagar46.github.io/)|[Link](https://github.com/girisagar46/girisagar46.github.io)|
 | [dvatvani.github.io](http://dvatvani.github.io) | [Link](https://github.com/dvatvani/dvatvani.github.io) |
@@ -31,3 +30,4 @@ This is a way to see how things looks like in many settings.
 |[christiancardone.com](https://www.christiancardone.com/)| [Link](https://github.com/Christian-Cardone/Christian-Cardone.github.io)
 |[trapdoor.cloud](https://trapdoor.cloud/)| [Link](https://github.com/ashleykleynhans/pelican)
 |[TradingFacts](https://tradingfacts.net/)| [Link](https://tradingfacts.net/)
+| [epoc.fr](https://epoc.fr/) | (not yet available) |
