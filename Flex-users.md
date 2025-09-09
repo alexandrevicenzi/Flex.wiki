@@ -29,5 +29,5 @@ This is a way to see how things looks like in many settings.
 |[rate1.site](https://rate1.site/)| [Link](https://github.com/rate1)
 |[christiancardone.com](https://www.christiancardone.com/)| [Link](https://github.com/Christian-Cardone/Christian-Cardone.github.io)
 |[trapdoor.cloud](https://trapdoor.cloud/)| [Link](https://github.com/ashleykleynhans/pelican)
-|[TradingFacts](https://tradingfacts.net/)| [Link](https://tradingfacts.net/)
+|[quant.engineering](https://quant.engineering/)| [Link](https://quant.engineering/)
 | [epoc.fr](https://epoc.fr/) | (not yet available) |
