@@ -30,4 +30,5 @@ This is a way to see how things looks like in many settings.
 |[christiancardone.com](https://www.christiancardone.com/)| [Link](https://github.com/Christian-Cardone/Christian-Cardone.github.io)
 |[trapdoor.cloud](https://trapdoor.cloud/)| [Link](https://github.com/ashleykleynhans/pelican)
 |[quant.engineering](https://quant.engineering/)| [Link](https://quant.engineering/)
-| [epoc.fr](https://epoc.fr/) | (not yet available) |
+| [epoc.fr](https://epoc.fr/) | (not yet available)
+|[michal.parusinski.me](https://michal.parusinski.me/)| [Link](https://michal.parusinski.me/)|
